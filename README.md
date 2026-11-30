@@ -1,9 +1,9 @@
 # Exercice 1 :
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/24d70521-b4db-4e4c-906b-cac52962948a" />
 # Exercice 2 : 
-   # Test alphabet
+    Test alphabet
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9f03fbba-3a7c-4f04-ac8d-b0f1f9c10ace" />
-   # Test twoTask
+   Test twoTask
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a1edb446-0ff7-4b85-8309-2950889bb129" />
 
 # Exercice 3 :
