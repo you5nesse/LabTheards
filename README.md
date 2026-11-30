@@ -1,3 +1,16 @@
+# Objectifs :
+*Comprendre le fonctionnement des threads en Java.
+
+*Créer et exécuter plusieurs threads.
+
+*Utiliser Runnable et Thread.
+
+*Gérer les accès concurrents aux ressources partagées.
+
+*Éviter les problèmes liés à la concurrence.
+
+*Maîtriser les mécanismes de synchronisation.
+
 # Exercice 1 :
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/24d70521-b4db-4e4c-906b-cac52962948a" />
 # Exercice 2 : 
